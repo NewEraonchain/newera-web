@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Whitepaper &middot; NewEra</title>
-<meta name="description" content="The NewEra whitepaper: the vision, how the platform works today, the creator economy, the prompt marketplace, NEA credits and the planned token, security, and the roadmap." />
+<meta name="description" content="The NewEra whitepaper: the vision, how the platform works today, the creator economy, the prompt marketplace, platform credits, NEA tokenomics and the KuCoin listing, security, and the roadmap." />
 <link rel="icon" type="image/png" href="favicon logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -29,6 +29,27 @@
 .wp-table th{color:var(--lg-text);font-weight:600;background:rgba(255,255,255,.03);white-space:nowrap}
 .wp-table thead th:empty{display:none}.wp-table tr:last-child td{border-bottom:0}
 .wp-table td:first-child{color:var(--lg-text)}
+#smart-contracts .wp-table th{white-space:normal}
+#tokenomics{container-type:inline-size}
+#tokenomics table{font-variant-numeric:tabular-nums}
+#tokenomics :is(th,td)[align=right]{text-align:right}
+#tokenomics :is(th,td){padding:10px 8px;white-space:normal}
+#tokenomics .unlocks{font-size:13px}
+#tokenomics .unlocks tbody tr:last-child{background:rgba(205,255,77,.06)}
+@container (max-width:710px){
+  .unlocks{position:relative}
+  .unlocks thead{display:block;position:absolute;inset:0 auto auto 0;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .unlocks,.unlocks tbody,.unlocks tr{display:block}
+  .unlocks tr{padding:10px 14px;border-bottom:1px solid var(--lg-line)}
+  .unlocks tr:last-child{border:0}
+  #tokenomics .unlocks td{display:flex;justify-content:space-between;gap:8px;border:0;padding:3px 0}
+  .unlocks td:first-child{font-size:15px;font-weight:600;margin-bottom:4px}
+  .unlocks td:not(:first-child)::before{content:attr(data-label);text-align:left;color:var(--lg-muted)}
+}
+@container (max-width:340px){
+  #tokenomics :is(th,td){padding-inline:4px}
+  .unlocks tr{padding-inline:10px}
+}
 .wp-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0 0 18px}
 .wp-card{display:block;border:1px solid var(--lg-line);border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.02);text-decoration:none!important;margin:0 0 14px}
 .wp-cards .wp-card{margin:0}
@@ -98,7 +119,7 @@
         <div class="dm-head">
           <span class="dm-eyebrow"><i></i> Whitepaper</span>
           <h1>The NewEra Whitepaper</h1>
-          <div class="dm-updated">Last updated: September 2026</div>
+          <div class="dm-updated">Last updated: December 2026</div>
         </div>
 
         <section class="doc-sec" id="introduction">
@@ -121,8 +142,8 @@
 <p>NewEra&#39;s first phase ran on BNB Smart Chain mainnet, with on-chain payments and gasless ERC-4337 account abstraction. As of 18 September 2026, all accounting moved into the platform, and on-chain settlement is paused.</p>
 <p>The reason is simple. Settling every action on a chain made the product slower and dependent on sponsored gas. Creation should be instant and free of crypto friction. Balances users held from the first phase were carried over into their accounts.</p>
 <p>This is a pause, not an abandonment. Verifiable on-chain settlement is planned to return in a later phase. Until it does, the record of balances and ownership is held by NewEra, and you are trusting the platform for it. The <a href="#security">Security</a> section says exactly what that means.</p>
-<h3>NEA, the platform credit</h3>
-<p><strong>NEA</strong> powers everything on NewEra.</p>
+<h3>Platform credits</h3>
+<p>The app displays credit balances in NEA. The amounts below refer to platform credits.</p>
 <div class="wp-table"><table>
 <thead>
 <tr>
@@ -147,13 +168,15 @@
 <td>5%</td>
 </tr>
 </tbody></table></div>
-<p>Listings and purchases settle in NEA, inside the platform, instantly. If a generation fails, the 10 NEA is refunded automatically.</p>
-<div class="wp-note"><span class="k">Note</span><p>NEA is a utility credit for using NewEra. It is not an investment, and it cannot be withdrawn or exchanged for money outside the platform.</p>
-</div><h3>Where to go next</h3>
+<p>Purchases settle instantly in platform credits. If a generation fails, the 10 NEA is refunded automatically.</p>
+<h3>NEA token and listing</h3>
+<p>The NEA token generation event (TGE) is scheduled for <strong>December 23, 2026</strong> on BNB Smart Chain. The KuCoin listing is scheduled for <strong>December 23, 2026, 09:00 UTC</strong>.</p>
+<p>See the <a href="#nea-token">credit conversion policy</a>, <a href="#tokenomics">tokenomics</a> and <a href="#smart-contracts">contract address</a>. Follow NewEra on <a href="https://x.com/New_EraAI">X (@New_EraAI)</a> and <a href="https://t.me/New_EraAi">Telegram (@New_EraAi)</a> for updates.</p>
+<h3>Where to go next</h3>
 <div class="wp-cards"><a class="wp-card link" href="#platform-architecture"><div class="c-t">How it works</div><p>Sign in, generate, own, and sell the full flow in four steps.</p>
 </a><a class="wp-card link" href="#platform-architecture"><div class="c-t">Platform architecture</div><p>How the platform keeps its records today, and where on-chain settlement fits later.</p>
 </a><a class="wp-card link" href="#nea-token"><div class="c-t">NEA credits</div><p>How credits reach you and how they move through the platform.</p>
-</a><a class="wp-card link" href="#smart-contracts"><div class="c-t">Contracts</div><p>The NEA token contract address, published ahead of TGE.</p>
+</a><a class="wp-card link" href="#smart-contracts"><div class="c-t">Contracts</div><p>Verify the BNB Smart Chain address and read the token audit.</p>
 </a></div>
         </section>
 
@@ -180,7 +203,7 @@
 <p>NewEra starts with images because images are where AI creation is most alive right now. The model underneath it is not about images.</p>
 <p>It is about a creator economy where the work, the ownership, and the payment all live in the same place, and, in time, verifiable by anyone. Images first. Then the formats that follow: prompts, collections, and the creative surfaces AI opens next.</p>
 <p>The goal is not to build a better AI art site. It is to make the ownership question boring, so creators can go back to making things.</p>
-<div class="wp-note"><span class="k">Note</span><p>NEA is a utility credit for using NewEra. It is not an investment, and it cannot be withdrawn or exchanged for money outside the platform. Nothing in this document is a promise of future features, value, or returns.</p>
+<div class="wp-note"><span class="k">Note</span><p>Nothing in this document is a promise of future features, value, or returns.</p>
 </div>
         </section>
 
@@ -226,8 +249,7 @@
 <p>Closing that gap is the entire product.</p>
 <p>It is not fully closed today, and we would rather say so than imply otherwise. NewEra currently removes the onboarding friction, pays creators instantly at a fixed 95/5 split, and gives prompts a market. The part that needs a public chain, proof that does not depend on trusting us, ran in NewEra&#39;s first phase, is paused now, and is planned to return in a later phase.</p>
 <a class="wp-card link" href="#platform-architecture"><div class="c-t">How NewEra addresses this</div><p>Work recorded as yours, no gas and no crypto to buy, a 95/5 split applied on every sale, and a market for prompts.</p>
-</a><div class="wp-note"><span class="k">Note</span><p>NEA is a utility credit for using NewEra. It is not an investment, and it cannot be withdrawn or exchanged for money outside the platform.</p>
-</div>
+</a>
         </section>
 
         <section class="doc-sec" id="the-new-era-solution">
@@ -297,8 +319,7 @@
 </ol>
 <p>At no point do they pay gas, wait for a payout, or meet a fee that was not stated up front.</p>
 <a class="wp-card link" href="#nea-token"><div class="c-t">See how NEA moves through the platform</div><p>How credits reach you, and what each action costs.</p>
-</a><div class="wp-note"><span class="k">Note</span><p>NEA is a utility credit for using NewEra. It is not an investment, and it cannot be withdrawn or exchanged for money outside the platform.</p>
-</div>
+</a>
         </section>
 
         <section class="doc-sec" id="platform-architecture">
@@ -363,8 +384,7 @@
 <div class="wp-cards"><div class="wp-card"><div class="c-t">You do not have to trust us for</div><p>Your wallet. NewEra never sees or holds your keys, signing in moves no funds, and the live product never sends a transaction from your wallet.</p>
 </div><div class="wp-card"><div class="c-t">You do have to trust us for</div><p>The record of your balance and what you own. That the 95/5 split and the 10 NEA cost are applied as stated. Availability of the interface. Uptime of image generation.</p>
 </div></div><p>If NewEra went offline today, the record of balances and ownership would go offline with it. In the first phase that was not true, because the records were on a public chain. That is the real cost of the pause, and it is the reason verifiable on-chain settlement is planned to return in a later phase rather than being dropped.</p>
-<div class="wp-note"><span class="k">Note</span><p>Platform credits are free credits for using NewEra during pre-launch. They have no monetary value and cannot be withdrawn or exchanged for money outside the platform.</p>
-</div>
+
         </section>
 
         <section class="doc-sec" id="ai-generation-engine">
@@ -459,8 +479,7 @@
 <li><strong>Generation can fail.</strong> Providers rate limit and go down. When every fallback fails, the generation fails and the charge is refunded.</li>
 </ul>
 <a class="wp-card link" href="#nea-token"><div class="c-t">How NEA moves through the platform</div><p>Welcome credits, generation cost, sale splits, and rewards.</p>
-</a><div class="wp-note"><span class="k">Note</span><p>NEA is a utility credit for using NewEra. It is not an investment, and it cannot be withdrawn or exchanged for money outside the platform.</p>
-</div>
+</a>
         </section>
 
         <section class="doc-sec" id="creator-economy">
@@ -573,12 +592,9 @@
 <p>On NewEra a creator lists the prompt behind an image as a separate asset. The prompt stays locked, with the image as its public preview. A buyer pays and unlocks the exact text. The creator keeps 95 percent, identical to any other sale.</p>
 <p>An image is a single item: when it sells, it leaves the market. A prompt is different. It can sell to many buyers, once each, and the creator earns 95 percent every time.</p>
 <p>The image is the output. The prompt is the craft. Both should be sellable.</p>
-<h3>What NEA is, and what it is not</h3>
-<p>This section is not fine print. Read it before you read anything else about earning.</p>
-<div class="wp-cards"><div class="wp-card"><div class="c-t">What NEA is</div><p>A utility credit for using NewEra, held in your NewEra account. It pays for generation and settles purchases between creators on the platform.</p>
-</div><div class="wp-card"><div class="c-t">What NEA is not</div><p>An investment, a security, a share of revenue, or a claim on anything. It cannot be withdrawn or exchanged for money outside the platform.</p>
-</div></div><p>&quot;Earning&quot; on NewEra means earning credits you can spend on NewEra. When a creator receives 95 percent of a sale, they receive 95 percent of the credits the buyer spent. Those credits fund more generation and more purchases inside the platform.</p>
-<p>NewEra makes no representation about NEA having a price, a market, a listing anywhere, or any monetary value at all. Nothing on this page is a promise of income, returns, or future value.</p>
+<h3>How creators receive credits</h3>
+<p>If a buyer spends 100 credits, the creator receives 95 credits in their NewEra account. Those credits can fund new images or marketplace purchases. See <a href="#nea-token">NEA</a> for how this balance relates to the on-chain token.</p>
+<p>A sale does not guarantee income, a return or future value.</p>
 <div class="wp-note"><span class="k">Note</span><p>The value of a creation or a prompt is whatever another creator will spend on it, which may be nothing. There is no guaranteed buyer and no guaranteed resale value.</p>
 </div><a class="wp-card link" href="risk.html"><div class="c-t">Read the risk statement</div><p>What to understand before using NewEra.</p>
 </a>
@@ -642,8 +658,7 @@
 <p>NewEra sets no floor beyond a 5 NEA minimum, no ceiling, and no suggested price.</p>
 <div class="wp-note"><span class="k">Note</span><p>Any marketplace involves pricing and demand risk. The value of a creation or a prompt is whatever another creator will spend on it, which may be nothing. There is no guaranteed buyer, resale value, or return.</p>
 </div><a class="wp-card link" href="#creator-economy"><div class="c-t">Creator economy</div><p>How credits reach creators, and what they are and are not.</p>
-</a><div class="wp-note"><span class="k">Note</span><p>Platform credits are free credits for using NewEra during pre-launch. They have no monetary value and cannot be withdrawn or exchanged for money outside the platform.</p>
-</div>
+</a>
         </section>
 
         <section class="doc-sec" id="prompt-marketplace">
@@ -700,48 +715,19 @@
 </div><h3>What this changes</h3>
 <p>Prompt engineering has been unpaid labor since the day models became good.</p>
 <p>The skill is real, the demand is real, and there has never been a place to price it. This is that place.</p>
-<div class="wp-note"><span class="k">Note</span><p>NEA is a utility credit for using NewEra. It is not an investment, and it cannot be withdrawn or exchanged for money outside the platform. The value of a prompt is whatever another creator will spend on it, which may be nothing.</p>
+<div class="wp-note"><span class="k">Note</span><p>The value of a prompt is whatever another creator will spend on it, which may be nothing.</p>
 </div>
         </section>
 
         <section class="doc-sec" id="nea-token">
           <h2><span class="num">10</span> NEA</h2>
-          <p class="wp-lede">Free platform credits today. A separate token at TGE. They are not the same thing.</p>
-<div class="wp-note warn"><span class="k">Important</span><p><strong>Read this before anything else.</strong></p>
-<p>The NEA you receive on NewEra today is a <strong>free platform credit</strong>, distributed during the pre-launch phase so creators can test the platform. It has no monetary value, it is not for sale, and it will not be listed on any exchange.</p>
-<p>A <strong>separate NEA token</strong> will be introduced at TGE. It is a different thing entirely: a token contract, where today&#39;s credit is a balance in your NewEra account.</p>
-<p><strong>Platform credits do not convert into the NEA token.</strong> Nothing you earn today becomes something tradeable later. There is no allocation, no airdrop entitlement, and no conversion path.</p>
-</div><h3>Today: free platform credits</h3>
-<p>During pre-launch, NewEra distributes free credits so creators can use the entire platform without spending anything.</p>
-<div class="wp-table"><table>
-<thead>
-<tr>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody><tr>
-<td>What it is</td>
-<td>A free platform credit for using NewEra</td>
-</tr>
-<tr>
-<td>Where it is held</td>
-<td>In your NewEra account. It is not an on-chain token</td>
-</tr>
-<tr>
-<td>Monetary value</td>
-<td>None</td>
-</tr>
-<tr>
-<td>Withdrawable or exchangeable</td>
-<td>No</td>
-</tr>
-<tr>
-<td>Convertible to the NEA token</td>
-<td>No</td>
-</tr>
-</tbody></table></div>
-<p>Credits exist for one reason: so you can generate, list, buy, and sell without a wallet full of crypto, and decide whether NewEra is worth your time.</p>
+          <p class="wp-lede">NewEra records platform credits in your account. The NEA token lives on BNB Smart Chain.</p>
+<h3>The on-chain NEA token</h3>
+<p>The token generation event is scheduled for <strong>December 23, 2026</strong>. The KuCoin listing is scheduled for <strong>December 23, 2026, 09:00 UTC</strong>. See the <a href="#smart-contracts">contract address</a> and <a href="#tokenomics">tokenomics</a>.</p>
+<h3>Do platform credits convert to NEA?</h3>
+<p>The app currently offers no conversion from platform credits to on-chain NEA. No conversion rate or start date applies. The KuCoin listing does not automatically transfer your platform balance to a wallet or exchange account.</p>
+<h3>Platform credits</h3>
+<p>Use credits in your NewEra account to generate images and buy images or prompts. When you sell work, you receive your share in platform credits.</p>
 <p>Your wallet is used only to sign in, with a free message signature. It never holds your credits, and no transaction is ever sent from it. Every change to your balance is recorded in your account&#39;s history, and a balance can never go negative.</p>
 <div class="wp-note"><span class="k">Note</span><p>In NewEra&#39;s first phase, the platform credit was an ERC-20 on BNB Smart Chain. On-chain settlement is paused, and the credit is now a balance held in your NewEra account. Balances users held from that phase were carried over into their accounts.</p>
 </div><h4>How credits reach you</h4>
@@ -770,278 +756,147 @@
 <td>0</td>
 </tr>
 </tbody></table></div>
-<h3>After TGE: the NEA token</h3>
-<p>At TGE, NewEra introduces the actual NEA token. Free credit distribution ends at that point, and generation is paid for with the token.</p>
-<p>The token contract is deployed. Its address, symbol, and supply are published on the <a href="#smart-contracts">Smart Contracts</a> section. <strong>TGE is targeted for the first week of October 2026.</strong></p>
-<div class="wp-note warn"><span class="k">Important</span><p>The NEA token is <strong>not live, not listed, and not for sale.</strong> There is no presale.</p>
-<p>Any listing, price, presale, or allocation offered for this token before an official announcement is a scam. Verify every address against the <a href="#smart-contracts">Smart Contracts</a> section.</p>
-<p>The TGE window is a target, not a commitment. It may move.</p>
-</div><h3>The transition</h3>
-<p>NewEra runs in two phases. The switch is deliberate.</p>
-<ol class="wp-steps"><li><div class="st-t">Phase 1: free credits (now)</div><p>Credits are distributed at no cost. Creators use the platform, test the marketplace, and build collections. Nothing costs money and nothing is worth money.</p>
-</li><li><div class="st-t">Phase 2: the token (after TGE)</div><p>Free credit distribution ends. Generation is paid for with the NEA token. The platform mechanics stay identical.</p>
-</li></ol><div class="wp-cards"><div class="wp-card"><div class="c-t">What changes</div><p>Where the credit comes from. Free distribution ends.</p>
-</div><div class="wp-card"><div class="c-t">What does not change</div><p>10 per generation. 95/5 split. No gas for users. Prompts as assets.</p>
-</div></div><h4>What happens to credits you already hold</h4>
-<p>Credits earned in Phase 1 remain in your account and remain usable on the platform under whatever terms NewEra publishes at TGE.</p>
-<p>They do <strong>not</strong> convert into the NEA token, they carry no monetary value, and they confer no claim, allocation, or entitlement of any kind.</p>
-<div class="wp-note warn"><span class="k">Important</span><p>Do not accumulate platform credits as an investment. They are not one. They cannot be sold, converted, or redeemed for anything outside NewEra.</p>
-</div><h3>What is fixed, and where</h3>
-<p>These numbers are the same for every user and every sale. Where they are held has changed, and that is worth stating.</p>
-<div class="wp-cards"><div class="wp-card"><div class="c-t">Applied by the platform</div><p>The 50 welcome amount. The 10 per generation. The 95/5 marketplace split. The one-time task and referral rewards.</p>
-</div><div class="wp-card"><div class="c-t">Not in a contract today</div><p>In the first phase these were set in contract code. While on-chain settlement is paused, they are platform rules, and you are relying on NewEra to apply them.</p>
-</div></div><p>The contracts from the first phase are still on BNB Smart Chain mainnet, but the live product does not use them. Verifiable on-chain settlement is planned to return in a later phase.</p>
-<h3>Plainly stated</h3>
-<p>Platform credits are not an investment, not a security, not a claim on revenue, and not a pre-allocation of the NEA token. They cannot be withdrawn or exchanged for money.</p>
-<p>Earning 95 percent of a sale means receiving 95 percent of the credits the buyer spent. Those credits are spent on NewEra. They are not income.</p>
-<p>NewEra makes no representation that platform credits or the NEA token will have any price, market, listing, or future value. Nothing on this page is a promise of returns.</p>
-<div class="wp-note"><span class="k">Note</span><p>The value of a creation or a prompt is whatever another creator will spend on it, which may be nothing. There is no guaranteed buyer, resale value, or return.</p>
-</div><a class="wp-card link" href="risk.html"><div class="c-t">Read the risk statement</div><p>What to understand before using NewEra.</p>
+<h3>How the platform applies these rules</h3>
+<p>NewEra records credit balances and applies the 95/5 marketplace split in its own accounting system. The first-phase platform contracts remain on BNB Smart Chain, but the app does not use them while on-chain settlement is paused.</p>
+<a class="wp-card link" href="risk.html"><div class="c-t">Read the risk statement</div><p>Understand the risks of platform balances and on-chain tokens.</p>
 </a>
         </section>
 
         <section class="doc-sec" id="tokenomics">
           <h2><span class="num">11</span> Tokenomics</h2>
-          <p class="wp-lede">30,000,000,000 NEA. Allocation, vesting, and what unlocks when.</p>
-<div class="wp-note"><span class="k">Note</span><p>This page describes the NEA token planned for TGE. It does not describe the platform credit used on NewEra today, which is a balance in your NewEra account with no monetary value. See <a href="#nea-token">NEA</a>.</p>
-</div><h3>Supply</h3>
+          <p class="wp-lede">The total supply is 30,000,000,000 NEA on BNB Smart Chain. The schedule releases the full supply by the end of Month 2.</p>
+<h3>Circulating supply</h3>
+<p>The token generation event (TGE) is scheduled for <strong>December 23, 2026</strong>. The figures below are cumulative and apply to the <a href="#smart-contracts">NEA token</a>. Platform credits are tracked separately.</p>
 <div class="wp-table"><table>
 <thead>
 <tr>
-<th></th>
-<th></th>
+<th>Milestone</th>
+<th align="right">Circulating NEA</th>
+<th align="right">Share of supply</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>Symbol</td>
-<td>NEA</td>
+<td>At TGE</td>
+<td align="right">8,700,000,000</td>
+<td align="right">29%</td>
 </tr>
 <tr>
-<td>Total supply</td>
-<td>30,000,000,000 NEA</td>
+<td>End of Month 1</td>
+<td align="right">15,000,000,000</td>
+<td align="right">50%</td>
 </tr>
 <tr>
-<td>Standard</td>
-<td>ERC-20</td>
-</tr>
-<tr>
-<td>Chain</td>
-<td>BNB Smart Chain</td>
-</tr>
-<tr>
-<td>TGE</td>
-<td>Targeted for the first week of October 2026</td>
-</tr>
-<tr>
-<td>Mint function</td>
-<td>Disabled after deployment. Supply is fixed.</td>
+<td>End of Month 2</td>
+<td align="right">30,000,000,000</td>
+<td align="right">100%</td>
 </tr>
 </tbody></table></div>
-<p>The supply is fixed at deployment. No further NEA can be minted, by anyone, including us.</p>
-<div class="wp-note"><span class="k">Note</span><p>The TGE window is a target, not a commitment. Listing timelines depend on factors outside NewEra&#39;s control and may move.</p>
-</div><h3>Allocation</h3>
-<div class="wp-table"><table>
+<h3>Allocation and unlock schedule</h3>
+<p>The three milestone columns show cumulative unlocks in NEA. For example, the 5,250,000,000 ecosystem tokens available by the end of Month 1 include the 2,100,000,000 released at TGE.</p>
+<div class="wp-table"><table class="unlocks" aria-label="Cumulative NEA unlocks by allocation">
 <thead>
 <tr>
 <th>Allocation</th>
-<th>Percent</th>
-<th>NEA</th>
-<th>Purpose</th>
+<th align="right">Share</th>
+<th align="right">Total NEA</th>
+<th align="right">At TGE</th>
+<th align="right">End of Month 1</th>
+<th align="right">End of Month 2</th>
 </tr>
 </thead>
 <tbody><tr>
-<td><strong>Ecosystem and rewards</strong></td>
-<td>35%</td>
-<td>10,500,000,000</td>
-<td>Creator rewards, bonus tasks, referrals, and generation subsidies</td>
+<td data-label="Allocation">Ecosystem and rewards</td>
+<td align="right" data-label="Share">35%</td>
+<td align="right" data-label="Total NEA">10,500,000,000</td>
+<td align="right" data-label="At TGE">2,100,000,000</td>
+<td align="right" data-label="End of Month 1">5,250,000,000</td>
+<td align="right" data-label="End of Month 2">10,500,000,000</td>
 </tr>
 <tr>
-<td><strong>Treasury and reserve</strong></td>
-<td>20%</td>
-<td>6,000,000,000</td>
-<td>Operations, infrastructure, gas sponsorship, and contingency</td>
+<td data-label="Allocation">Treasury and reserve</td>
+<td align="right" data-label="Share">20%</td>
+<td align="right" data-label="Total NEA">6,000,000,000</td>
+<td align="right" data-label="At TGE">0</td>
+<td align="right" data-label="End of Month 1">1,500,000,000</td>
+<td align="right" data-label="End of Month 2">6,000,000,000</td>
 </tr>
 <tr>
-<td><strong>Team and core contributors</strong></td>
-<td>15%</td>
-<td>4,500,000,000</td>
-<td>Founders and core team, fully vested</td>
+<td data-label="Allocation">Team and core contributors</td>
+<td align="right" data-label="Share">15%</td>
+<td align="right" data-label="Total NEA">4,500,000,000</td>
+<td align="right" data-label="At TGE">0</td>
+<td align="right" data-label="End of Month 1">1,350,000,000</td>
+<td align="right" data-label="End of Month 2">4,500,000,000</td>
 </tr>
 <tr>
-<td><strong>Liquidity</strong></td>
-<td>12%</td>
-<td>3,600,000,000</td>
-<td>Exchange listings and market depth</td>
+<td data-label="Allocation">Liquidity</td>
+<td align="right" data-label="Share">12%</td>
+<td align="right" data-label="Total NEA">3,600,000,000</td>
+<td align="right" data-label="At TGE">3,600,000,000</td>
+<td align="right" data-label="End of Month 1">3,600,000,000</td>
+<td align="right" data-label="End of Month 2">3,600,000,000</td>
 </tr>
 <tr>
-<td><strong>Marketing and growth</strong></td>
-<td>10%</td>
-<td>3,000,000,000</td>
-<td>User acquisition, partnerships, campaigns</td>
+<td data-label="Allocation">Marketing and growth</td>
+<td align="right" data-label="Share">10%</td>
+<td align="right" data-label="Total NEA">3,000,000,000</td>
+<td align="right" data-label="At TGE">1,500,000,000</td>
+<td align="right" data-label="End of Month 1">1,500,000,000</td>
+<td align="right" data-label="End of Month 2">3,000,000,000</td>
 </tr>
 <tr>
-<td><strong>Community and airdrop</strong></td>
-<td>5%</td>
-<td>1,500,000,000</td>
-<td>Early supporters and community programs</td>
+<td data-label="Allocation">Community and airdrop</td>
+<td align="right" data-label="Share">5%</td>
+<td align="right" data-label="Total NEA">1,500,000,000</td>
+<td align="right" data-label="At TGE">1,500,000,000</td>
+<td align="right" data-label="End of Month 1">1,500,000,000</td>
+<td align="right" data-label="End of Month 2">1,500,000,000</td>
 </tr>
 <tr>
-<td><strong>Advisors and partners</strong></td>
-<td>3%</td>
-<td>900,000,000</td>
-<td>Strategic advisors, vested</td>
+<td data-label="Allocation">Advisors and partners</td>
+<td align="right" data-label="Share">3%</td>
+<td align="right" data-label="Total NEA">900,000,000</td>
+<td align="right" data-label="At TGE">0</td>
+<td align="right" data-label="End of Month 1">300,000,000</td>
+<td align="right" data-label="End of Month 2">900,000,000</td>
 </tr>
 <tr>
-<td><strong>Total</strong></td>
-<td><strong>100%</strong></td>
-<td><strong>30,000,000,000</strong></td>
-<td></td>
+<td data-label="Allocation"><strong>Total circulating</strong></td>
+<td align="right" data-label="Share"><strong>100%</strong></td>
+<td align="right" data-label="Total NEA"><strong>30,000,000,000</strong></td>
+<td align="right" data-label="At TGE"><strong>8,700,000,000</strong></td>
+<td align="right" data-label="End of Month 1"><strong>15,000,000,000</strong></td>
+<td align="right" data-label="End of Month 2"><strong>30,000,000,000</strong></td>
 </tr>
 </tbody></table></div>
-<h3>Vesting</h3>
-<p>The point of a vesting schedule is that the team cannot leave before the product does.</p>
-<div class="wp-table"><table>
-<thead>
-<tr>
-<th>Allocation</th>
-<th>At TGE</th>
-<th>Cliff</th>
-<th>Vesting</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Ecosystem and rewards</td>
-<td>0%</td>
-<td>None</td>
-<td>Released as earned, over 48 months</td>
-</tr>
-<tr>
-<td>Treasury and reserve</td>
-<td>0%</td>
-<td>6 months</td>
-<td>36 months linear</td>
-</tr>
-<tr>
-<td>Team and core contributors</td>
-<td>0%</td>
-<td>12 months</td>
-<td>36 months linear</td>
-</tr>
-<tr>
-<td>Liquidity</td>
-<td>100%</td>
-<td>None</td>
-<td>Unlocked at listing</td>
-</tr>
-<tr>
-<td>Marketing and growth</td>
-<td>10%</td>
-<td>None</td>
-<td>24 months linear</td>
-</tr>
-<tr>
-<td>Community and airdrop</td>
-<td>25%</td>
-<td>None</td>
-<td>12 months linear</td>
-</tr>
-<tr>
-<td>Advisors and partners</td>
-<td>0%</td>
-<td>12 months</td>
-<td>24 months linear</td>
-</tr>
-</tbody></table></div>
-<div class="wp-note"><span class="k">Note</span><p>Team and advisor allocations have a full 12 month cliff. Nothing unlocks in the first year. After the cliff, tokens vest linearly, monthly.</p>
-</div><h3>Circulating supply at TGE</h3>
-<p>Only three buckets unlock anything on day one.</p>
-<div class="wp-table"><table>
-<thead>
-<tr>
-<th>Source</th>
-<th>NEA at TGE</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Liquidity</td>
-<td>3,600,000,000</td>
-</tr>
-<tr>
-<td>Marketing (10%)</td>
-<td>300,000,000</td>
-</tr>
-<tr>
-<td>Community and airdrop (25%)</td>
-<td>375,000,000</td>
-</tr>
-<tr>
-<td><strong>Circulating at TGE</strong></td>
-<td><strong>4,275,000,000</strong></td>
-</tr>
-<tr>
-<td><strong>Percent of total supply</strong></td>
-<td><strong>14.25%</strong></td>
-</tr>
-</tbody></table></div>
-<p>The team holds nothing liquid at TGE. Neither do advisors. Neither does the treasury.</p>
+<p>The liquidity and community allocations unlock in full at TGE. By the end of Month 1, half of the ecosystem allocation and half of the marketing allocation are available. The same milestone unlocks 25% of the treasury allocation, 30% of the team allocation and one third of the advisor allocation. By the end of Month 2, no tokens remain locked under this schedule.</p>
 <h3>Where the ecosystem allocation goes</h3>
-<p>The largest bucket exists to pay creators, not to sit in a wallet.</p>
+<p>NewEra allocates 10,500,000,000 NEA to ecosystem programs and rewards.</p>
 <div class="wp-cards"><div class="wp-card"><div class="c-t">Creator rewards</div><p>Bonus tasks, referral rewards, and creator incentive programs.</p>
 </div><div class="wp-card"><div class="c-t">Generation subsidies</div><p>Reduced-cost or sponsored generation during growth phases.</p>
 </div><div class="wp-card"><div class="c-t">Gas sponsorship</div><p>Funding sponsored gas when on-chain settlement returns in a later phase. The live product sends no transactions today, so nothing is being sponsored now.</p>
 </div><div class="wp-card"><div class="c-t">Grants and campaigns</div><p>Creator grants, contests, and partner integrations.</p>
-</div></div><p>Ecosystem tokens are released as they are earned, not on a calendar. Unearned tokens stay locked.</p>
-<h3>Demand</h3>
-<p>NEA has one job on NewEra: it pays for things.</p>
-<div class="wp-table"><table>
-<thead>
-<tr>
-<th>Sink</th>
-<th>Effect</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Generation</td>
-<td>10 NEA per image, to the fee collector</td>
-</tr>
-<tr>
-<td>Marketplace fee</td>
-<td>5 percent of every sale, to the fee collector</td>
-</tr>
-<tr>
-<td>Purchases</td>
-<td>Buyers spend NEA, sellers receive 95 percent</td>
-</tr>
-</tbody></table></div>
-<p>Every image generated and every sale executed moves NEA out of a user&#39;s balance. The platform captures 10 NEA per generation and 5 percent per sale, and nothing else.</p>
-<div class="wp-note"><span class="k">Note</span><p>There is no staking, no yield, and no rewards for holding. NEA is spent, not farmed.</p>
-</div><h3>What this document does not promise</h3>
-<a class="wp-card link" href="risk.html"><div class="c-t">Read the risk statement</div><p>What to understand before acquiring or using any token.</p>
+</div></div><a class="wp-card link" href="risk.html"><div class="c-t">Read the risk statement</div><p>What to understand before acquiring or using any token.</p>
 </a>
         </section>
 
         <section class="doc-sec" id="smart-contracts">
           <h2><span class="num">12</span> Smart Contracts</h2>
-          <p class="wp-lede">The NEA token contract, published early so you can verify it before TGE.</p>
+          <p class="wp-lede">Verify the NEA token on BNB Smart Chain and check the scope of its security review.</p>
 <h3>NEA token</h3>
-<p>The token that will be listed at TGE.</p>
 <div class="wp-table"><table>
 <thead>
 <tr>
-<th></th>
-<th></th>
+<th>Token details</th>
+<th>Value</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>Address</td>
-<td><code>0x562BFE0Eb9180928665cfe67c97Bc410964dd014</code></td>
-</tr>
-<tr>
 <td>Symbol</td>
 <td>NEA</td>
 </tr>
 <tr>
-<td>Chain</td>
+<td>Network</td>
 <td>BNB Smart Chain (chain ID 56)</td>
 </tr>
 <tr>
@@ -1050,20 +905,21 @@
 </tr>
 <tr>
 <td>Total supply</td>
-<td>30,000,000,000</td>
+<td>30,000,000,000 NEA</td>
 </tr>
 <tr>
 <td>TGE</td>
-<td>Targeted for the first week of October 2026</td>
+<td>December 23, 2026</td>
+</tr>
+<tr>
+<td>KuCoin listing</td>
+<td>December 23, 2026, 09:00 UTC</td>
 </tr>
 </tbody></table></div>
-<div class="wp-note"><span class="k">Note</span><p>The TGE window is a target, not a commitment. Listing timelines depend on factors outside NewEra&#39;s control and may move. Any change will be announced through official channels.</p>
-</div><div class="wp-note warn"><span class="k">Important</span><p>The NEA token is <strong>not live, not listed, and not for sale.</strong> There is no presale.</p>
-<p>Any listing, price, presale, or allocation offered for this token before an official announcement is a scam. The address above is published now precisely so that when TGE happens, you can check it against an address you already had, from a source you already trusted.</p>
-</div><h3>This is not the platform credit</h3>
-<p>The free credits you use on NewEra today are <strong>not this token, and today they are not a contract at all</strong>. They are a balance held in your NewEra account. They have no monetary value, and they do not convert into this token.</p>
-<a class="wp-card link" href="#nea-token"><div class="c-t">Read the difference</div><p>Platform credits today. A listed token at TGE. They are not the same thing.</p>
-</a><h3>Platform contracts</h3>
+<p><strong>Contract address</strong></p>
+<p><a href="https://bscscan.com/token/0x562BFE0Eb9180928665cfe67c97Bc410964dd014"><code>0x562BFE0Eb9180928665cfe67c97Bc410964dd014</code></a></p>
+<p>Check the network and the full address before making a transfer. See the <a href="#tokenomics">allocation and unlock schedule</a> and <a href="#nea-token">how platform credits work</a>.</p>
+<h3>Platform contracts</h3>
 <p>NewEra&#39;s first phase ran on three contracts on BNB Smart Chain mainnet: a credit token, a Generation contract, and a Marketplace contract. A standard ERC-4337 EntryPoint handled gasless transactions.</p>
 <p><strong>The live product does not use these contracts.</strong> As of 18 September 2026, on-chain settlement is paused and all accounting happens inside the platform. A wallet is used only to sign in, with a free message signature. Balances users held from the first phase were carried over into their accounts.</p>
 <p>Verifiable on-chain settlement is planned to return in a later phase. Nothing on this page should be read as a design or a date for that.</p>
@@ -1100,9 +956,8 @@
 </tbody></table></div>
 <p>While on-chain settlement is paused, you cannot read these numbers in the source of a contract that applies them. You are relying on NewEra to apply them as stated. Every balance change they cause is recorded in your account&#39;s history.</p>
 <h3>Contract security</h3>
-<div class="wp-note warn"><span class="k">Important</span><p><strong>The contracts have not undergone a third-party security audit.</strong></p>
-<p>They are deployed and verified, which means the source is public and matches the bytecode. It does not mean the source has been reviewed by a security firm. Read the contracts before you commit anything you cannot afford to lose.</p>
-</div><div class="wp-note"><span class="k">Note</span><p>Platform credits are free credits for using NewEra during pre-launch. They have no monetary value and cannot be withdrawn or exchanged for money outside the platform. The NEA token is not live and nothing on this page is an offer to sell it.</p>
+<p>Zenith Studio LLC reviewed the NEA token contract source code on October 15, 2026. The <a href="/%24NEA-Audit-ReportV1.0.pdf">NEA security audit report (PDF)</a> covers the source supplied for the address above. The review excluded independent verification of the deployed bytecode, tokenomics, other contracts and off-chain systems.</p>
+<div class="wp-note warn"><span class="k">Important</span><p>The first-phase platform contracts have not undergone a third-party security audit. The token review provides no assurance about the platform&#39;s accounting or marketplace code.</p>
 </div>
         </section>
 
@@ -1115,7 +970,7 @@
 <p>Your NEA balance, your images, and your listings are different. They are records in NewEra&#39;s platform database. In the first phase those records were on BNB Smart Chain, where you could verify them yourself and NewEra could not alter them. On-chain settlement is paused, so today you are trusting the platform to keep that record correctly. We are saying this plainly because it is the most important change on this page.</p>
 <div class="wp-cards"><div class="wp-card"><div class="c-t">You control</div><p>Your wallet and its keys. Whether to sign in. What you generate, list, price, and buy.</p>
 </div><div class="wp-card"><div class="c-t">NewEra controls</div><p>The platform database: the record of every NEA balance, every ownership record, every listing, and the platform fee account.</p>
-</div></div><p>NEA is a platform credit with no monetary value, and it cannot be withdrawn. That limits what is at stake, but it does not change the fact: the record is ours to keep, and you are relying on us to keep it.</p>
+</div></div><p>NewEra maintains the record of your platform credits. You can check your account history in the app and verify on-chain NEA transfers separately on BNB Smart Chain.</p>
 <h3>Balance integrity</h3>
 <p>Since the platform holds the record, how the record is kept is what matters.</p>
 <ol class="wp-steps"><li><div class="st-t">Every change is recorded</div><p>Every credit, charge, refund, and reward is written to the account&#39;s history. The platform only ever adds entries. That is a rule of the software, not something the database enforces.</p>
@@ -1133,9 +988,8 @@
 <div class="wp-note"><span class="k">Note</span><p>On-chain settlement is paused, not abandoned. It made the product slower and dependent on sponsored gas. Verifiable on-chain settlement is planned to return in a later phase. No date or design is promised here.</p>
 </div><h3>Contract security</h3>
 <p>The contracts from the first phase, and the NEA token contract published for TGE, are on BNB Smart Chain mainnet. The live product does not use the first-phase contracts while on-chain settlement is paused.</p>
-<div class="wp-note warn"><span class="k">Important</span><p><strong>The contracts have not undergone a third-party security audit.</strong></p>
-<p>Verified source code is not the same as reviewed source code. Read the contracts, or have someone you trust read them, before you commit anything you cannot afford to lose.</p>
-</div><h3>What is applied and who operates it</h3>
+<p>The <a href="#smart-contracts">NEA token audit</a> covers the token source code only. The first-phase platform contracts and the current platform accounting code remain unaudited.</p>
+<h3>What is applied and who operates it</h3>
 <div class="wp-cards"><div class="wp-card"><div class="c-t">Applied automatically on every action</div><p>The 95/5 split. The 10 per generation. The 50 welcome amount. Atomic settlement of every sale. A recorded history behind every balance.</p>
 </div><div class="wp-card"><div class="c-t">Operated by NewEra</div><p>All of the above, plus the interface, the API and database, and image generation and storage.</p>
 </div></div><p>In the first phase, the first column lived in contract code and would have stayed true if NewEra went offline permanently. Today both columns are operated by NewEra. If NewEra went offline, the record of balances and ownership would go offline with it. That is the honest cost of the pause, and it is why verifiable on-chain settlement is planned to return.</p>
@@ -1160,9 +1014,7 @@
 <h3>Responsible disclosure</h3>
 <p>If you find a vulnerability, tell us before you tell anyone else.</p>
 <a class="wp-card link" href="contact.html"><div class="c-t">Report a security issue</div><p>Contact the team directly. We will respond, and we will not pursue researchers acting in good faith.</p>
-</a><div class="wp-note warn"><span class="k">Important</span><p><strong>Add a dedicated security contact before publishing.</strong> A generic contact page is not enough. Publish an address that reaches an engineer, and state your response window.</p>
-</div><div class="wp-note"><span class="k">Note</span><p>Platform credits are free credits for using NewEra during pre-launch. They have no monetary value and cannot be withdrawn or exchanged for money outside the platform.</p>
-</div>
+</a>
         </section>
 
         <section class="doc-sec" id="roadmap">
@@ -1183,37 +1035,9 @@
 <ol class="wp-steps"><li><div class="st-t">Public interface (live)</div><p>The web app is live. Anyone can sign in, claim free credits, and generate.</p>
 </li><li><div class="st-t">Mobile wallet support (live)</div><p>Sign-in works through WalletConnect as well as browser extensions, which covers mobile wallets.</p>
 </li><li><div class="st-t">Hardening</div><p>Wider testing of the full flow with real users: generation, listing, buying, prompts, and rewards. Bugs found here are cheaper than bugs found later.</p>
-</li></ol><h3>Phase 2: TGE</h3>
-<p><strong>Target: first week of October 2026</strong></p>
-<p>The transition from free credits to a real token.</p>
-<div class="wp-table"><table>
-<thead>
-<tr>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody><tr>
-<td>NEA token listed</td>
-<td>Exchanges, at TGE</td>
-</tr>
-<tr>
-<td>Free credit distribution</td>
-<td>Ends</td>
-</tr>
-<tr>
-<td>Generation</td>
-<td>Paid for with NEA acquired on an exchange</td>
-</tr>
-<tr>
-<td>Platform mechanics</td>
-<td>Unchanged</td>
-</tr>
-</tbody></table></div>
-<div class="wp-cards"><div class="wp-card"><div class="c-t">What changes</div><p>Where the credit comes from. Free distribution ends.</p>
-</div><div class="wp-card"><div class="c-t">What does not change</div><p>10 per generation. 95/5 split. No gas for users. Prompts as assets.</p>
-</div></div><div class="wp-note warn"><span class="k">Important</span><p>Platform credits earned before TGE do not convert into the NEA token. There is no allocation, no airdrop entitlement, and no conversion path. See <a href="#nea-token">NEA</a>.</p>
-</div><p>Vesting contracts for team, treasury, and advisor allocations are deployed and publicly verifiable before any token is distributed.</p>
+</li></ol><h3>Phase 2: Token generation and listing</h3>
+<p>The NEA token generation event is scheduled for <strong>December 23, 2026</strong> on BNB Smart Chain. The KuCoin listing is scheduled for <strong>December 23, 2026, 09:00 UTC</strong>.</p>
+<p>The <a href="#tokenomics">unlock schedule</a> starts at 29% of supply at TGE, reaches 50% by the end of Month 1 and reaches 100% by the end of Month 2. See <a href="#nea-token">NEA</a> for how the listing relates to platform credits.</p>
 <h3>Phase 3: After TGE</h3>
 <p><strong>Target: Q4 2026</strong></p>
 <p>The obvious gaps in what exists today, in the order they matter.</p>
@@ -1236,12 +1060,11 @@
 <p>Stating this is as useful as stating the roadmap.</p>
 <ul>
 <li><strong>No staking, no yield, no rewards for holding.</strong> NEA is spent, not farmed.</li>
-<li><strong>No presale.</strong> Anyone offering one is running a scam.</li>
+<li><strong>No presale.</strong></li>
 <li><strong>No changes to the 95/5 split.</strong> While on-chain settlement is paused it is a platform rule rather than contract code, so this is our commitment, not something you can verify. We are stating it as one.</li>
 <li><strong>No custody of wallets or funds.</strong> We never see or hold your keys, and the live product never sends a transaction from your wallet. We do hold the record of balances and ownership today. See <a href="#security">Security</a>.</li>
-<li><strong>No claim of a security audit.</strong> The contracts have not been audited by a third party. They are verified, which is not the same thing.</li>
 </ul>
-<div class="wp-note"><span class="k">Note</span><p>Platform credits are free credits for using NewEra during pre-launch. They have no monetary value and cannot be withdrawn or exchanged for money outside the platform. Nothing on this page is a promise of features, timelines, value, or returns.</p>
+<div class="wp-note"><span class="k">Note</span><p>Nothing on this page is a promise of features, timelines, value, or returns.</p>
 </div>
         </section>
 
@@ -1252,20 +1075,13 @@
 <p>Do not make a financial decision based on anything in this document. Consult your own professional advisers.</p>
 </div><h3>No offer, no solicitation</h3>
 <p>Nothing in this whitepaper constitutes an offer, invitation, or recommendation to purchase, sell, or hold NEA or any other asset.</p>
-<p>There is no presale. There is no private round being offered through this document. Any person or channel offering you an allocation, presale, or early purchase of NEA before an official announcement is committing fraud.</p>
-<h3>Two different things are called NEA</h3>
-<p>This is the single most important distinction in this document.</p>
-<div class="wp-cards"><div class="wp-card"><div class="c-t">Platform credits (today)</div><p>Free credits distributed during pre-launch, held in your NewEra account. No monetary value. Not for sale. Never listed. Not convertible.</p>
-</div><div class="wp-card"><div class="c-t">The NEA token (at TGE)</div><p>A separate contract, intended for exchange listing. Not live. Not for sale. No presale.</p>
-</div></div><p><strong>Platform credits do not convert into the NEA token.</strong> Credits earned, purchased, traded, or accumulated on the platform confer no claim, allocation, entitlement, airdrop, or right of any kind with respect to the NEA token.</p>
-<p>If you are using NewEra in the expectation that your credits will become a tradeable asset, that expectation is incorrect. Stop.</p>
-<h3>Platform credits are not an investment</h3>
-<p>Platform credits are a utility credit for using NewEra. They are not a security, not a share, not a claim on revenue, assets, or profits, and not a financial instrument.</p>
-<p>They cannot be withdrawn, redeemed, or exchanged for money, cryptocurrency, or anything of value outside the platform.</p>
-<p>Receiving 95 percent of a sale means receiving 95 percent of the credits the buyer spent. Those credits are spent on NewEra. They are not income.</p>
+<p>Check the <a href="#smart-contracts">NEA contract and KuCoin listing details</a> against NewEra&#39;s official announcements.</p>
+<h3>Platform credits and the NEA token</h3>
+<p>NewEra records platform credits in your account. Creators receive 95% of the credits a buyer spends on a sale. These credits pay for generation and marketplace purchases. A credit balance alone does not guarantee a token allocation, an airdrop or income.</p>
+<p>The NEA token is issued on BNB Smart Chain. See <a href="#nea-token">NEA</a> for the current credit conversion policy.</p>
 <h3>No representation of value</h3>
-<p>NewEra makes no representation, warranty, or guarantee that platform credits or the NEA token will have any price, market, liquidity, listing, utility, or value at any time, now or in the future.</p>
-<p>Token prices, if any market ever exists, may go to zero. The value of an image or a prompt is whatever another user will spend on it, which may be nothing. There is no guaranteed buyer, no guaranteed resale value, and no guaranteed return.</p>
+<p>NewEra does not guarantee a token price, trading volume, liquidity or future value.</p>
+<p>The price of NEA can fall to zero. The value of an image or a prompt is whatever another user will spend on it, which may be nothing. There is no guaranteed buyer, no guaranteed resale value, and no guaranteed return.</p>
 <h3>Forward-looking statements</h3>
 <p>This document contains statements about future plans, features, timelines, and intentions. These are targets and intentions, not commitments.</p>
 <p>Roadmap items, TGE timing, listings, the return of on-chain settlement, and planned features may be delayed, changed materially, or abandoned entirely. Dates are estimates. Nothing described as planned, targeted, intended, or exploratory should be relied upon.</p>
@@ -1273,7 +1089,7 @@
 <p>As of 18 September 2026, balances, ownership, and sales are recorded in NewEra&#39;s platform database, not on a public blockchain. You cannot independently verify them, and you are relying on NewEra to keep that record accurately and to keep it available.</p>
 <p>The 95/5 split, the 10 NEA generation cost, and the reward amounts are applied by the platform. They are not enforced by a smart contract, and they are not guaranteed by one.</p>
 <h3>Smart contract risk</h3>
-<p>The contracts have <strong>not undergone a third-party security audit.</strong></p>
+<p>The <a href="#smart-contracts">token source code review</a> did not cover the first-phase platform contracts. Those contracts have not undergone a third-party security audit.</p>
 <p>Verified source code means the published source matches the deployed bytecode. It does not mean the code has been reviewed by a security firm, and it does not mean the code is free of bugs.</p>
 <p>Smart contracts can contain vulnerabilities. Funds interacting with them can be lost, permanently, with no recourse. Read the contracts, or have someone you trust read them, before you commit anything you cannot afford to lose.</p>
 <p>The live product does not use the first-phase platform contracts while on-chain settlement is paused, and it never asks your wallet to send a transaction. This section applies to the NEA token contract, to the first-phase contracts, and to any contracts a later phase introduces.</p>
@@ -1334,7 +1150,7 @@
             <div class="foot-tag">Create with AI.<br><b>Own what you make.</b></div>
             <div class="foot-social">
               <a href="https://x.com/New_EraAI" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23.3 22h-6.9l-5.4-7-6.1 7H2l8.1-9.3L1 2h7l4.9 6.5L18.9 2Zm-1.2 18h1.9L7.4 3.9H5.4L17.7 20Z"/></svg></a>
-              <a href="https://t.me/Leo_Park23" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.4 18.7 19.6c-.2 1-.9 1.3-1.8.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.3-.1-.5-.6-.2L6.3 13 1.6 11.5c-1-.3-1-.9.2-1.4l19-7.3c.9-.3 1.6.2 1.1 1.6Z"/></svg></a>
+              <a href="https://t.me/New_EraAi" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.4 18.7 19.6c-.2 1-.9 1.3-1.8.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.3-.1-.5-.6-.2L6.3 13 1.6 11.5c-1-.3-1-.9.2-1.4l19-7.3c.9-.3 1.6.2 1.1 1.6Z"/></svg></a>
               <a href="https://substack.com/@neweraonchain" aria-label="Substack"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 4.6h18v2.5H3z"/><path d="M3 9.1h18v2.5H3z"/><path d="M3 13.6h18V22l-9-5.3L3 22z"/></svg></a>
               <a href="https://linktr.ee/NewEraAI" aria-label="Linktree"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.736 5.853l4.005-4.117 2.325 2.38-4.2 4.005h5.908v3.305h-5.937l4.229 4.108-2.325 2.334-5.74-5.769-5.74 5.769-2.325-2.325 4.229-4.108H1.901V8.121h5.908l-4.2-4.004 2.324-2.381 4.005 4.117V0h3.797v5.853zM10.084 16.063h3.797v7.937h-3.797v-7.937z"/></svg></a>
               <a href="https://www.linkedin.com/company/newera-ai" aria-label="LinkedIn"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zM4.943 13.394V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg></a>

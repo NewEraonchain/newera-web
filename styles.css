@@ -284,6 +284,7 @@
   .faq-q .pl::before,.faq-q .pl::after{content:"";position:absolute;background:currentColor;border-radius:2px}
   .faq-q .pl::before{left:0;right:0;top:10px;height:2px}
   .faq-q .pl::after{top:0;bottom:0;left:10px;width:2px}
+  .faq-a a{color:var(--acc)}
   .faq-item.open .pl{transform:rotate(135deg)}
   .faq-a{max-height:0;overflow:hidden;color:var(--muted);font-size:15px;line-height:1.66;transition:max-height .38s var(--ease),padding .38s var(--ease);padding:0 22px}
   .faq-item.open .faq-a{max-height:500px;padding:0 22px 22px}
